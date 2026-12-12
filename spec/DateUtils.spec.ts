@@ -20,7 +20,7 @@ describe('DateUtils', () => {
         it('1995-06-01 -> 2016-08-12', () => {
             let start: Date = new Date(1995, 5, 1);
             let end: Date = new Date(2016, 7, 12);
-            expect(DateUtils.getYearDifference(start, end, true))
+            expect(DateUtils.getYearDifference(start, end, true)).toBe(21.21);
         });
     });
 
